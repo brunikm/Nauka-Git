@@ -87,7 +87,7 @@
 
     .nav-links {
       display: flex;
-      gap: 1.15rem;
+      gap: 1.1rem;
       flex-wrap: wrap;
     }
 
@@ -115,9 +115,9 @@
       display: inline-block;
       padding: 0.35rem 0.95rem;
       border-radius: 999px;
-      background: rgba(240, 80, 50, 0.15);
-      border: 1px solid rgba(240, 80, 50, 0.4);
-      color: #ff8a73;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      color: #34d399;
       font-size: 0.85rem;
       font-weight: 600;
       margin-bottom: 1.2rem;
@@ -484,6 +484,25 @@
       padding-top: 0.85rem;
     }
 
+    /* Dziennik zmian (Changelog) */
+    .release-tag {
+      display: inline-block;
+      font-family: "Cascadia Code", Consolas, monospace;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.15rem 0.55rem;
+      border-radius: 6px;
+      background: rgba(16, 185, 129, 0.15);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+
+    .release-tag.old {
+      background: rgba(148, 163, 184, 0.12);
+      color: var(--muted);
+      border-color: var(--border);
+    }
+
     /* Zasoby */
     .resource-link {
       text-decoration: none;
@@ -539,6 +558,7 @@
         <a href="#galezie">Gałęzie</a>
         <a href="#ratunek">Cofanie zmian</a>
         <a href="#faq">FAQ</a>
+        <a href="#wersje">Wersje</a>
       </nav>
     </div>
   </header>
@@ -547,7 +567,7 @@
     <!-- Hero -->
     <section class="hero">
       <div class="container">
-        <span class="badge">Kompletny przewodnik dla początkujących</span>
+        <span class="badge">Wydanie v0.2 · Kompletny przewodnik dla początkujących</span>
         <h1>Naucz się <span>Git i GitHub</span><br>od pierwszego <code>git init</code></h1>
         <p>
           Praktyczny poradnik krok po kroku: dowiedz się, jak działa kontrola wersji, jak nie zgubić swoich zmian, jak pracować na gałęziach i jak opublikować projekt w sieci.
@@ -941,6 +961,35 @@
       </div>
     </section>
 
+    <!-- Rozdział 8: Dziennik zmian (Changelog) -->
+    <section id="wersje">
+      <div class="container">
+        <span class="chapter-tag">Rozdział 8</span>
+        <h2>Dziennik zmian strony (Releases)</h2>
+        <p class="section-lead">
+          Ta strona jest wdrażana automatycznie przez <strong>GitHub Actions</strong> wyłącznie w momencie opublikowania nowego wydania (Release).
+        </p>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3><span class="release-tag">v0.2</span> Aktualne wydanie</h3>
+            <ul>
+              <li>Dodano widoczny znacznik wersji w nagłówku i stopce strony.</li>
+              <li>Utworzono sekcję z dziennikiem zmian (Changelog) do testowania automatycznego wdrożenia.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3><span class="release-tag old">v0.1</span> Pierwsza publikacja</h3>
+            <ul>
+              <li>Opublikowano kompletny poradnik Git i GitHub dla początkujących.</li>
+              <li>Skonfigurowano workflow <code>pages.yml</code> wyzwalany przy publikacji wydania.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Dodatkowe materiały -->
     <section style="border-bottom: none;">
       <div class="container">
@@ -973,7 +1022,7 @@
 
   <footer>
     <div class="container">
-      <p>Poradnik Git i GitHub dla początkujących • Opublikowano przez GitHub Pages</p>
+      <p>Poradnik Git i GitHub dla początkujących (<strong>v0.2</strong>) • Opublikowano automatycznie przez GitHub Actions</p>
     </div>
   </footer>
 
